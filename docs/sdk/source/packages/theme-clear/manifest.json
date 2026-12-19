@@ -23,7 +23,7 @@
   ],
   "icon": "assets/icons/theme-clear.png",
   "depiction": "depiction.json",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "description": "Squircle icons, number badges, clear glass and a minimal status area without the date.",
   "requires": {
     "features": [
