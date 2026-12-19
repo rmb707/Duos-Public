@@ -76,4 +76,4 @@ please report them rather than working around them in the translation.
 Signing keys, passwords, SDK paths, personal layouts, account information, or copied application code. No GPL code and
 nothing that needs root. Check screenshots for notifications, contacts and account names.
 
-Contributions use the project's MIT license. Keep notices for third-party material and say where it came from.
+Contributions use the project's MIT + NO CLAUDE License (MITNC-1.0; see LICENSE). Keep notices for third-party material and say where it came from.

@@ -22,7 +22,7 @@
   ],
   "icon": "assets/icons/roll-call.png",
   "depiction": "depiction.json",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "description": "A row of app icons above Notification Center. Tap one to show only that app.",
   "requires": {
     "features": [

@@ -22,7 +22,7 @@
   ],
   "icon": "assets/icons/palette.png",
   "depiction": "depiction.json",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "description": "Notification cards take on a soft version of their app’s color.",
   "requires": {
     "features": [

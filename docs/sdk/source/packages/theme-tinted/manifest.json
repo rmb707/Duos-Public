@@ -23,7 +23,7 @@
   ],
   "icon": "assets/icons/theme-tinted.png",
   "depiction": "depiction.json",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "description": "Icons tinted from your wallpaper, with badges in each app’s color.",
   "requires": {
     "features": [
