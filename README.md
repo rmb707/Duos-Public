@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/made%20for-Galaxy%20Z%20Fold%208-5E5CE6" alt="Made for the Galaxy Z Fold 8">
   <img src="https://img.shields.io/badge/Android%2017-One%20UI%209-3DDC84" alt="Android 17, One UI 9">
   <img src="https://img.shields.io/badge/root-not%20needed-2A2966" alt="Root not needed">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-blue" alt="License: MITNC-1.0"></a>
   <a href="https://ko-fi.com/Z8Z2LCWU8"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support upstream development on Ko-fi"></a>
 </p>
 
@@ -148,5 +148,5 @@ by Apple, Google or Samsung.
 
 ## License
 
-[MIT](LICENSE), like Folio and DuoLauncher, whose notices are kept in `LICENSE`. Third-party licenses are in
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), copyright NorfBay LLC. Folio and DuoLauncher were MIT-licensed, and their notices are kept in `LICENSE`. Third-party licenses are in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

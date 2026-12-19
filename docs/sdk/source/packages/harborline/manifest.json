@@ -22,7 +22,7 @@
   ],
   "icon": "assets/icons/harborline.png",
   "depiction": "depiction.json",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "description": "Dock icons swell under your finger as you slide along the dock.",
   "requires": {
     "features": [
