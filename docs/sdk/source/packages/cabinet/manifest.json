@@ -22,7 +22,7 @@
   ],
   "icon": "assets/icons/cabinet.png",
   "depiction": "depiction.json",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "description": "Swipe up on an app icon for a small panel with its shortcuts, latest notifications and music controls.",
   "requires": {
     "features": [

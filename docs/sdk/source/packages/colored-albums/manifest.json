@@ -22,7 +22,7 @@
   ],
   "icon": "assets/icons/colored-albums.png",
   "depiction": "depiction.json",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "description": "The music card and the island’s sound bars take on the album art’s color.",
   "requires": {
     "features": [

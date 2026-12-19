@@ -23,7 +23,7 @@
   ],
   "icon": "assets/icons/theme-dark.png",
   "depiction": "depiction.json",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "description": "Dark app icons, softer badge colors and a dimmer status rail.",
   "requires": {
     "features": [
